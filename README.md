@@ -4,6 +4,9 @@ A lightweight, native Windows utility designed to calculate SHA-256 hashes for l
 
 Designed for users who need **proof of integrity** combined with **performance benchmarking** (start time, end time, and duration down to the millisecond).
 
+[![Watch the Demo](https://img.youtube.com/vi/iHaQsWqKrHg/0.jpg)](https://www.youtube.com/shorts/iHaQsWqKrHg)
+> *Click the image above to watch a quick demo.*
+
 ## Features
 
 * **SHA-256 Hashing:** Uses native Windows cryptographic libraries.
